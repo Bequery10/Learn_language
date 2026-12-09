@@ -8,7 +8,8 @@ A completely local translator
 ## Live Demo
 
 
-https://github.com/user-attachments/assets/9a0c4d00-173d-4bae-a6fe-4fb55507260c
+https://github.com/user-attachments/assets/b5f729c8-05b9-4357-bb53-646c58df5c9b
+
 
 ## How to use
 - Highlight and press d
