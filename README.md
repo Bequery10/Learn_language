@@ -2,8 +2,8 @@
 A completely local translator
 
 - Current Supports:
->OS: Linux
->Languages: de -> en
+> OS: Linux    
+> Languages: de -> en
 
 ## Live Demo
 
